@@ -2,7 +2,7 @@
 
 When we start working with a new entity, the first thing we do is defining or modeling that entity. In this document we will see how to model the entity model itself
 
-## Definitions of involved entities and relation ships
+## Definitions of involved entities and relationships
 
 ```
 Entity {
